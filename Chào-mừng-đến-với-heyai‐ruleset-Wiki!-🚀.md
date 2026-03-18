@@ -1,4 +1,3 @@
-# Chào mừng đến với heyai-ruleset Wiki! 🚀
 ### Biến AI của bạn thành một Staff-level Engineer thực thụ.
 
 **heyai-ruleset** không chỉ là một bộ quy tắc thông thường; đây là một **Hệ điều hành cho quy trình làm việc (Workflow OS)** được thiết kế để chuẩn hóa cách các mô hình ngôn ngữ lớn (LLM) như Gemini, Claude, hay GPT tương tác với dự án của bạn.
