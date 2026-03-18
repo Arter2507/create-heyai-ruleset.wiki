@@ -1,2 +1,1 @@
-*Để biết chi tiết về kiến trúc kỹ thuật, vui lòng tham khảo thư mục [docs/](https://github.com/Arter2507/create-heyai-ruleset/tree/main/docs) trong repository.*
-(*For detailed technical architecture, please refer to the docs/ folder in the repository.*)
+Created with ❤️ by Arter2507 and AI Collaborators
