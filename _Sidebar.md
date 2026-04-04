@@ -15,7 +15,7 @@
 
 ## 🤝 Cộng đồng / Community
 - **[Đóng góp / Contributing](Contributing)**
-- **[Báo lỗi / Report Bug](Report-bugs)**
+- **[Báo lỗi / Report Bug](Report-bug)**
 
 ---
 *Phiên bản / Version:* 
