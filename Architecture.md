@@ -27,5 +27,5 @@ Khi chạy lệnh khởi tạo, Pilo sẽ tự động tạo ra một cấu trú
 
 ---
 <div align="justify">
-  <b>⬅️ Trước:</b> <a href="Customization">Tùy chỉnh / Customization</a> | <b>Tiếp theo:</b> <a href="Coding-Standards">Tiêu chuẩn Code / Coding Standards</a> <b>➡️</b>
+  <b>⬅️ Trước:</b> <a href="Customization">Tùy chỉnh / Customization</a> | <b>Tiếp theo:</b> <a href="Code-Standars">Tiêu chuẩn Code / Coding Standards</a> <b>➡️</b>
 </div>
