@@ -7,15 +7,15 @@
 ---
 
 ## 🛠 Kỹ thuật / Technical
-- **[Kiến trúc / Architecture](https://github.com/Arter2507/create-heyai-ruleset/tree/main/docs)**
-- **[Tiêu chuẩn Code / Coding Standards](Rule-Groups#nhóm-4-coding-standards)**
-- **[Bảo mật / Security](Rule-Groups#nhóm-6-quality--security)**
+- **[Kiến trúc / Architecture](hArchitecture)**
+- **[Tiêu chuẩn Code / Coding Standards](Code-Standars)**
+- **[Bảo mật / Security](Security)**
 
 ---
 
 ## 🤝 Cộng đồng / Community
-- **[Đóng góp / Contributing](https://github.com/Arter2507/create-heyai-ruleset/blob/main/CONTRIBUTING.md)**
-- **[Báo lỗi / Report Bug](https://github.com/Arter2507/create-heyai-ruleset/issues)**
+- **[Đóng góp / Contributing](Contributing)**
+- **[Báo lỗi / Report Bug](Report-bugs)**
 
 ---
 *Phiên bản / Version:* 
