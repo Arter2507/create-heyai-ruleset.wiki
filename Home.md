@@ -36,3 +36,7 @@ graph TD
     D & E & F & G --> H[Generate Workspace + PILO_WIKI.md]
     H --> I["AI Task Force Ready"]
 ```
+---
+<div align="right">
+  <b>Tiếp theo:</b> <a href="How-to-Use">Cách sử dụng / How to Use</a> ➡️
+</div>
