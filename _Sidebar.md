@@ -19,5 +19,6 @@
 
 ---
 *Phiên bản / Version:* 
+
 [![Latest Release](https://img.shields.io/badge/Release-v2.2.0-orange.svg?style=flat-square&color=orange)](https://github.com/Arter2507/pilo-masterkit/releases)
 [![NPM version](https://img.shields.io/npm/v/@heyai-rules/pilo-masterkit.svg?style=flat-square&color=blue)](https://www.npmjs.com/package/@heyai-rules/pilo-masterkit)
