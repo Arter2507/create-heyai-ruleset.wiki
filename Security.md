@@ -16,5 +16,5 @@ Hãy gửi email trực tiếp cho đội ngũ bảo trì hoặc tạo một Sec
 
 ---
 <div align="justify">
-  <b>⬅️ Trước:</b> <a href="Coding-Standards">Tiêu chuẩn Code / Coding Standards</a> | <b>Tiếp theo:</b> <a href="Contributing">Đóng góp / Contributing</a> <b>➡️</b>
+  <b>⬅️ Trước:</b> <a href="Code-Standards">Tiêu chuẩn Code / Coding Standards</a> | <b>Tiếp theo:</b> <a href="Contributing">Đóng góp / Contributing</a> <b>➡️</b>
 </div>
