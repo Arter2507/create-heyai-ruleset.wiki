@@ -97,3 +97,8 @@ Chào mừng bạn đến với hệ thống lệnh **Slash Command** của Pilo
 | `/gradle-build` | Fix Gradle build errors for Android/KMP |
 | `/kotlin-build` | Fix Kotlin/Gradle compiler issues |
 | `/cpp-build` | Fix C++ build errors, CMake, and linker problems |
+
+---
+<div align="justify">
+  <b>⬅️ Trước:</b> <a href="How-to-Use">Cách sử dụng / How to Use</a> | <b>Tiếp theo:</b> <a href="Customization">Tùy chỉnh / Customization</a> <b>➡️</b>
+</div>
