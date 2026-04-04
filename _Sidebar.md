@@ -7,7 +7,7 @@
 ---
 
 ## 🛠 Kỹ thuật / Technical
-- **[Kiến trúc / Architecture](hArchitecture)**
+- **[Kiến trúc / Architecture](Architecture)**
 - **[Tiêu chuẩn Code / Coding Standards](Code-Standars)**
 - **[Bảo mật / Security](Security)**
 
