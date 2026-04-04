@@ -1,7 +1,7 @@
 ## 📖 Tài liệu / Documentation
 - **[Trang chủ / Home](Home)**
 - **[Cách sử dụng / How to Use](How-to-Use)**
-- **[Các Nhóm quy tắc / Rule Groups](Rule-Groups)**
+- **[Các Nhóm Lệnh / Slash Commands](Slash-Groups)**
 - **[Tùy chỉnh / Customization](Customization)**
 
 ---
