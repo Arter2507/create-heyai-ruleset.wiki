@@ -1,7 +1,7 @@
 ## 📖 Tài liệu / Documentation
 - **[Trang chủ / Home](Home)**
 - **[Cách sử dụng / How to Use](How-to-Use)**
-- **[7 Nhóm quy tắc / 7 Rule Groups](Rule-Groups)**
+- **[Các Nhóm quy tắc / Rule Groups](Rule-Groups)**
 - **[Tùy chỉnh / Customization](Customization)**
 
 ---
@@ -18,4 +18,4 @@
 - **[Báo lỗi / Report Bug](https://github.com/Arter2507/create-heyai-ruleset/issues)**
 
 ---
-*Phiên bản: v1.0.0-latest*
+*Phiên bản:* [![NPM version](https://img.shields.io/npm/v/@heyai-rules/pilo-masterkit.svg?style=flat-square&color=blue)](https://www.npmjs.com/package/@heyai-rules/pilo-masterkit)
