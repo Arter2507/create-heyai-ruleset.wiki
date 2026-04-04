@@ -38,8 +38,9 @@ Sau khi cài đặt, bạn có thể điều khiển AI Agent bằng các lệnh
 > Để xem toàn bộ danh sách lệnh chi tiết, vui lòng truy cập trang **[Các Nhóm quy tắc / Rule Groups](Rule-Groups)**.
 
 ---
-<div style="display: flex; justify-content: space-between;">
-  <div><b>⬅️ Trước:</b> <a href="Home">Trang chủ / Home</a></div> | <div><b>Tiếp theo:</b> <a href="Rule-Groups">Các Nhóm quy tắc / Rule Groups</a> <b>➡️</b></div>
+---
+<div align="justify">
+  <b>⬅️ Trước:</b> <a href="Home">Trang chủ / Home</a> | <b>Tiếp theo:</b> <a href="Rule-Groups">Các Nhóm quy tắc / Rule Groups</a> <b>➡️</b>
 </div>
 
 
