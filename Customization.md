@@ -29,3 +29,8 @@ Pilo Masterkit hỗ trợ tạo file cấu hình cho nhiều nền tảng AI kh�
 - `AGENTS.md` (Dành cho các AI Coding Assistant chung như Cursor, Copilot, Windsurf...)
 
 Các file này được sinh ra hoàn toàn bằng ngôn ngữ bạn chọn (Anh/Việt) và chứa các **Personalized Triggers** (Tên gọi riêng của Agent). Bạn có thể mở các file này ra và thêm bớt các "System Prompt" đặc thù của công ty bạn vào đó.
+
+---
+<div align="justify">
+  <b>⬅️ Trước:</b> <a href="Rule-Groups">Các Nhóm quy tắc / Rule Groups</a> | <b>Tiếp theo:</b> <a href="Architecture">Kiến trúc / Architecture</a> <b>➡️</b>
+</div>
